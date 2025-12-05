@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Load p5.js ONCE -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/p5.min.js"></script>
+</head>
+
+<body>
+
+    <!-- ⭐ REMOVED starfield div — p5 will render background itself -->
+
+    <header id="header">
+        <a href="#" class="logo gradient-text">Portfolio</a>
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#">Services</a>
+            <a href="#">Skills</a>
+            <a href="#">Education</a>
+            <a href="#">Experience</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="home">
+        <div class="home-img"></div>
+
+        <div class="home-content">
+            <h1>Hi, It's <span>Rohin</span></h1>
+            <h3 class="typing-text">I'm a <span></span></h3>
+            <p>A Portfolio website for my Critical Computation Lab class at Parsons!</p>
+
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects">
+        <h2>Projects</h2>
+
+        <div class="project-gallery">
+            <div class="project-card">
+                <div class="project-tab"><img src="project1.jpg"></div>
+                <a class="project-btn" href="https://editor.p5js.org/rohinc2000/full/Bx5vKPtdK">Lost and Found</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-tab"><img src="project2.jpg"></div>
+                <a class="project-btn" href="#">Face Generator</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-tab"><img src="project3.jpg"></div>
+                <a class="project-btn" href="#">Exquisite Corpse</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-tab"><img src="project4.jpg"></div>
+                <a class="project-btn" href="#">Experimental Clock</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-tab"><img src="project5.jpg"></div>
+                <a class="project-btn" href="#">Optical Illusion</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-tab"><img src="project6.jpg"></div>
+                <a class="project-btn" href="#">Data Portrait</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-tab"><img src="project7.jpg"></div>
+                <a class="project-btn" href="#">Autobiographical Game</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Load your script -->
+    <script src="script.js"></script>
+</body>
+</html>

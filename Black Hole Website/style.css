@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+a { text-decoration: none; }
+
+/* ⭐ P5 Starfield Background */
+canvas {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    height: 100% !important;
+    z-index: -1 !important;  /* behind everything */
+    pointer-events: none;
+}
+
+/* Body */
+html { font-size: 62.5%; }
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    color: white;
+    background: transparent !important; /* prevents black repaint */
+    position: relative;
+}
+
+/* Header */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem 9%;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    transition: transform 0.3s ease;
+}
+
+.logo {
+    font-size: 3rem;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.gradient-text {
+    background: linear-gradient(45deg, red, orange, purple);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Nav */
+nav a {
+    font-size: 1.8rem;
+    color: #ff8c00;
+    margin-left: 4rem;
+    transition: 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+    color: #a64fff;
+}
+
+/* Home Section */
+.home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8rem;
+    padding-top: 120px;
+    min-height: 100vh;
+    position: relative;
+}
+
+.home-content h1 {
+    font-size: 6rem;
+    font-weight: 700;
+    text-shadow:
+        0 0 10px rgba(255,255,255,0.8),
+        0 0 20px rgba(255,255,255,0.5);
+}
+
+.home-content p {
+    font-size: 1.6rem;
+}
+
+/* ⭐ FINAL TYPEWRITER EFFECT + GLOW ⭐ */
+.typing-text {
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+.typing-text span {
+    position: relative;
+    color: #ff8c00;
+}
+
+/* Animated words WITH glow */
+.typing-text span::before {
+    content: "Student";
+    animation: words 9s infinite;
+    text-shadow:
+        0 0 10px rgba(255, 140, 0, 0.9),
+        0 0 20px rgba(255, 140, 0, 0.6),
+        0 0 35px rgba(255, 140, 0, 0.4);
+}
+
+/* Cursor */
+.typing-text span::after {
+    content: "";
+    position: absolute;
+    right: -6px;
+    width: 3px;
+    height: 100%;
+    background-color: transparent;
+    border-left: 3px solid #ff8c00;
+    animation: cursorBlink 0.6s infinite;
+}
+
+@keyframes cursorBlink {
+    0% { border-left-color: #ff8c00; }
+    50% { border-left-color: transparent; }
+    100% { border-left-color: #ff8c00; }
+}
+
+/* Word animation cycle */
+@keyframes words {
+    0%, 33% { content: "Student"; }
+    34%, 66% { content: "Designer"; }
+    67%, 100% { content: "Procrastinator"; }
+}
+
+/* Social Icons */
+.social-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.3);
+    color: #ff8c00;
+    font-size: 2rem;
+    margin-right: 1.5rem;
+    transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+    transform: scale(1.1);
+    color: #a64fff;
+}
+
+/* Projects */
+.projects {
+    padding: 5rem 9%;
+    position: relative;
+}
+
+.projects h2 {
+    text-align: center;
+    font-size: 4rem;
+}
+
+.project-gallery {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.project-tab {
+    width: 400px;
+    height: 600px;
+    background: #111;
+    overflow: hidden;
+    border-radius: 1.5rem;
+    transition: 0.3s ease;
+    box-shadow: 0 0 10px #ff8c00;
+}
+
+.project-tab:hover {
+    box-shadow: 0 0 15px #a64fff;
+}
+
+.project-tab img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-btn {
+    margin-top: 1rem;
+    padding: 0.8rem 2rem;
+    border-radius: 3rem;
+    background: rgba(255,140,0,0.1);
+    color: #ff8c00;
+    transition: 0.3s ease;
+}
+
+.project-btn:hover {
+    background: rgba(166,79,255,0.2);
+    color: #a64fff;
+    transform: scale(1.05);
+}
